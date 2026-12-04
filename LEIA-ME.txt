@@ -1,0 +1,14 @@
+INSTALAÇÃO
+1. Crie um repositório PÚBLICO no GitHub chamado folha-assistencia.
+2. Carregue todos os ficheiros desta pasta para a raiz do repositório.
+3. Abra Settings > Pages.
+4. Em Build and deployment escolha Deploy from a branch.
+5. Selecione main e /(root), depois Save.
+6. Quando publicar, abra https://SEU-UTILIZADOR.github.io/folha-assistencia/ no Safari do iPhone.
+7. Toque em Partilhar > Adicionar ao ecrã principal.
+
+PRIVACIDADE E LIMITAÇÕES
+O repositório contém apenas o código. Não coloque dados de clientes no GitHub.
+Os relatórios ficam guardados localmente no navegador/dispositivo, sem sincronização. Limpar os dados do Safari pode apagá-los; guarde os PDFs importantes.
+O PDF usa a função imprimir/guardar como PDF do navegador.
+O envio de emails e anexos ainda não está incluído nesta primeira versão. Teste antes de usar com dados reais.
