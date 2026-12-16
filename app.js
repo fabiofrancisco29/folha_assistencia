@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id),yr=new Date().getFullYear(),key='ra-seq-
 /* ===== Envio por email (ver apps-script.gs) =====
    MAIL_URL   = URL da implementação do Google Apps Script
    MAIL_TOKEN = a mesma palavra-passe que está no script */
-const MAIL_URL='COLA_AQUI_O_URL_DO_SCRIPT',MAIL_TOKEN='A_TUA_SENHA';
+const MAIL_URL='https://script.google.com/macros/s/AKfycbyoYdtacJ_I-Y3_bKIQhfsFUtAeHl8Q5GpcDFKL9H9HFvfE0p_zvuKas-oVMia2kTpNqg/exec',MAIL_TOKEN='QuemNão1990';
 
 function number(){let n=+(localStorage.getItem(key)||0)+1;localStorage.setItem(key,n);return `RA-${yr}-${String(n).padStart(4,'0')}`}let no=number();$('number').value=no;$('reportNo').textContent=no;$('date').value=new Date().toISOString().slice(0,10);
 
